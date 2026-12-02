@@ -1,9 +1,7 @@
 name: Repair seventh screenshot
 
 on:
-  push:
-    paths:
-      - ".github/workflows/repair-photo.yml"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,7 +10,7 @@ jobs:
   repair:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Fetch source screenshot
         env:
